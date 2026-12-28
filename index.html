@@ -1,61 +1,36 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <!--
-    Ostional.life – Landing Page (Single-file HTML)
-    Replace placeholders:
-      - https://ostional.life/ (canonical + OG URLs)
-      - /assets/... (images + icons)
-      - WhatsApp number if different from phone
-  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js')</script>
+  <title>Los Llanos: flat 5,000 m² lots near Nosara and Playa Ostional | Ostional.life</title>
+  <meta name="description" content="Eight flat lots of 5,000 m² or more in Río Montaña, Guanacaste, 10 minutes from Playa Ostional. From $150,000 with water and electricity included. Four available.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://ostional.life/">
 
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#ffffff">
 
-  <title>Ostional.life | Los Llanos – Spacious Lots Near Nosara & Iconic Beaches</title>
-  <meta name="description"
-    content="Los Llanos is a low-density community in Río Montaña, Costa Rica, offering large flat lots (5,000 m²+) near Nosara, Ostional, and Playa Pelada. Schedule a guided visit via WhatsApp." />
-  <meta name="robots" content="index,follow,max-image-preview:large" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ostional.life">
+  <meta property="og:title" content="Los Llanos: flat 5,000 m² lots near Nosara and Playa Ostional | Ostional.life">
+  <meta property="og:description" content="Eight flat lots of 5,000 m² or more in Río Montaña, Guanacaste, 10 minutes from Playa Ostional. From $150,000 with water and electricity included. Four available.">
+  <meta property="og:url" content="https://ostional.life/">
+  <meta property="og:image" content="https://ostional.life/assets/og/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Flat cleared land with a palm tree under a blue sky at Los Llanos.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Canonical -->
-  <link rel="canonical" href="https://ostional.life/" />
+  <link rel="preload" href="/assets/fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
 
-  <!-- Favicons / App Icons (replace paths with your real files) -->
-  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any" />
-  <link rel="icon" type="image/svg+xml" href="/assets/icons/icon.svg" />
-  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
-  <link rel="manifest" href="/site.webmanifest" />
-
-  <!-- Theme color -->
-  <meta name="theme-color" content="#ffffff" />
-
-  <!-- Open Graph (Facebook/LinkedIn/etc.) -->
-  <meta property="og:site_name" content="Ostional.life" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Ostional.life | Los Llanos – Spacious Lots Near Nosara & Iconic Beaches" />
-  <meta property="og:description"
-    content="Large flat lots (5,000 m²+) in Río Montaña, Costa Rica. Minutes to Nosara, Ostional, Playa Pelada, Guiones, and San Juanillo. Schedule a guided visit on WhatsApp." />
-  <meta property="og:url" content="https://ostional.life/" />
-  <meta property="og:image" content="https://ostional.life/assets/og/cover.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:locale" content="en_US" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ostional.life | Los Llanos – Spacious Lots Near Nosara & Iconic Beaches" />
-  <meta name="twitter:description"
-    content="Large flat lots (5,000 m²+) in Río Montaña, Costa Rica. Schedule a guided visit on WhatsApp." />
-  <meta name="twitter:image" content="https://ostional.life/assets/og/og-cover.jpg" />
-
-  <!-- Preconnect for fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-
-  <!-- Structured data: Organization + WebSite + RealEstateListing (basic) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -65,2007 +40,250 @@
         "name": "Ostional.life",
         "url": "https://ostional.life/",
         "telephone": "+50683189195",
-        "areaServed": "CR",
-        "logo": "https://ostional.life/assets/icons/logo.png",
-        "sameAs": []
+        "logo": "https://ostional.life/assets/icons/logo.png"
       },
       {
         "@type": "WebSite",
         "name": "Ostional.life",
         "url": "https://ostional.life/",
-        "inLanguage": "en",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://ostional.life/?q={search_term_string}",
-          "query-input": "required name=search_term_string"
-        }
+        "inLanguage": "en"
       },
       {
         "@type": "RealEstateListing",
-        "name": "Los Llanos – Spacious Lots (5,000 m²+)",
-        "url": "https://ostional.life/#los-llanos",
-        "description": "Low-density community in Río Montaña, Guanacaste, Costa Rica, offering large flat lots starting at 5,000 m². Near Nosara, Ostional, Playa Pelada, Guiones and San Juanillo.",
-        "telephone": "+50683189195",
-        "areaServed": "Río Montaña, Guanacaste, Costa Rica",
-        "image": [
-          "https://ostional.life/assets/gallery/Peladas.jpeg",
-          "https://ostional.life/assets/gallery/Guiones.jpeg"
-        ]
+        "name": "Los Llanos: flat lots of 5,000 m² or more",
+        "url": "https://ostional.life/#lots",
+        "description": "Eight flat lots of 5,000 m² or more in Río Montaña, Guanacaste, 10 minutes from Playa Ostional. From $150,000 with water and electricity included. Four available.",
+        "image": ["https://ostional.life/assets/gallery/1.jpg", "https://ostional.life/assets/gallery/2.jpg"]
       }
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #ffffff;
-      --card: #ffffff;
-      --text: #111110;
-      --muted: #6b6b69;
-      --brand: #1e7a3a;
-      --brand2: #2fa050;
-      --ok: #1e7a3a;
-      --warn: #b85c00;
-      --sold: #c0392b;
-      --line: rgba(0, 0, 0, .08);
-      --shadow: 0 1px 3px rgba(0, 0, 0, .05), 0 4px 16px rgba(0, 0, 0, .07);
-      --radius: 12px;
-      --max: 1120px;
-      /* Dark section tokens */
-      --dark-bg: #111110;
-      --dark-card: #1c1b1a;
-      --dark-text: #f0ede8;
-      --dark-muted: #888886;
-    }
-
-    * {
-      box-sizing: border-box
-    }
-
-    html {
-      scroll-behavior: smooth
-    }
-
-    body {
-      margin: 0;
-      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
-      font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
-      color: var(--text);
-      background: var(--bg);
-      line-height: 1.55;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none
-    }
-
-    .container {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      backdrop-filter: blur(16px) saturate(1.6);
-      background: rgba(255, 255, 255, .92);
-      border-bottom: 1px solid var(--line);
-      /* needed for mobile dropdown */
-      position: sticky;
-    }
-
-    .menu-toggle {
-      display: none;
-      background: none;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 8px 11px;
-      cursor: pointer;
-      color: var(--text);
-      font-size: 18px;
-      line-height: 1;
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 16px;
-      gap: 16px;
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      letter-spacing: .1px;
-      font-size: 15px;
-    }
-
-    .mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--brand), var(--brand2));
-      box-shadow: var(--shadow);
-      flex: 0 0 auto;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 4px;
-      align-items: center;
-      color: var(--muted);
-      font-weight: 500;
-      font-size: 14px;
-      flex-wrap: wrap
-    }
-
-    .nav-links a {
-      padding: 8px 12px;
-      border-radius: 8px;
-      transition: color .15s;
-    }
-
-    .nav-links a:hover {
-      background: rgba(0, 0, 0, .05);
-      color: var(--text)
-    }
-
-    .nav-ctas {
-      display: flex;
-      gap: 10px;
-      align-items: center;
-      flex-wrap: wrap
-    }
-
-    .btn {
-      display: inline-flex;
-      gap: 8px;
-      align-items: center;
-      justify-content: center;
-      padding: 11px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 14px;
-      border: 1px solid rgba(0, 0, 0, .12);
-      background: rgba(0, 0, 0, .04);
-      color: var(--text);
-      cursor: pointer;
-      transition: background .18s, border-color .18s, transform .18s;
-      white-space: nowrap;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      background: rgba(0, 0, 0, .07);
-      border-color: rgba(0, 0, 0, .18);
-    }
-
-    .btn.primary {
-      background: var(--text);
-      border-color: transparent;
-      color: var(--bg);
-      font-weight: 700;
-    }
-
-    .btn.primary:hover {
-      background: #2e2a24;
-    }
-
-    .btn.whatsapp {
-      background: #1fad50;
-      border-color: transparent;
-      color: #fff;
-    }
-
-    .btn.whatsapp:hover {
-      background: #1c9e49;
-    }
-
-    .btn.small {
-      padding: 9px 14px;
-      font-size: 13px;
-      border-radius: 8px;
-    }
-
-    .hero {
-      padding: 56px 0 28px;
-      border-top: none !important;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: 1.25fr .85fr;
-      gap: 26px;
-      align-items: start;
-    }
-
-    .badge {
-      display: inline-flex;
-      gap: 8px;
-      align-items: center;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(30, 122, 58, .07);
-      border: 1px solid rgba(30, 122, 58, .22);
-      color: var(--brand);
-      font-weight: 500;
-      font-size: 11.5px;
-      letter-spacing: .15em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      font-size: clamp(32px, 4vw, 54px);
-      line-height: 1.06;
-      margin: 16px 0 14px;
-      letter-spacing: -.7px;
-      font-weight: 900;
-    }
-
-    h1 .gradient-text {
-      background: linear-gradient(120deg, var(--brand), var(--brand2) 70%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .sub {
-      color: var(--muted);
-      font-size: clamp(15px, 1.5vw, 17px);
-      max-width: 58ch;
-      margin: 0 0 20px;
-      line-height: 1.65;
-      font-weight: 400;
-    }
-
-    .hero-cta {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin: 18px 0 14px;
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 10px;
-      margin-top: 18px;
-    }
-
-    @media (max-width: 980px) {
-      .stats {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    .stat {
-      background: rgba(0, 0, 0, .025);
-      border: 1px solid rgba(0, 0, 0, .07);
-      border-radius: var(--radius);
-      padding: 16px;
-      transition: border-color .2s, background .2s;
-    }
-
-    .stat:hover {
-      border-color: rgba(30, 122, 58, .28);
-      background: rgba(30, 122, 58, .04);
-    }
-
-    .stat b {
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -.2px;
-    }
-
-    .stat span {
-      display: block;
-      color: var(--muted);
-      font-weight: 500;
-      margin-top: 5px;
-      font-size: 12px;
-    }
-
-    .stat.highlight {
-      border-color: rgba(30, 122, 58, .28);
-      background: rgba(30, 122, 58, .05);
-    }
-
-    .stat.highlight b {
-      color: var(--brand);
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid rgba(0, 0, 0, .07);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .leadform {
-      padding: 16px;
-    }
-
-    .leadform h2 {
-      margin: 4px 0 8px;
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: -.2px;
-    }
-
-    .leadform p {
-      margin: 0 0 14px;
-      color: var(--muted);
-      font-size: 13.5px;
-      line-height: 1.6;
-    }
-
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin: 10px 0
-    }
-
-    label {
-      color: var(--muted);
-      font-weight: 600;
-      font-size: 12.5px;
-      letter-spacing: .2px;
-      text-transform: uppercase;
-    }
-
-    input,
-    select,
-    textarea {
-      padding: 11px 14px;
-      border-radius: 10px;
-      background: #f8f8f8;
-      border: 1px solid rgba(0, 0, 0, .12);
-      color: var(--text);
-      outline: none;
-      transition: border-color .18s, box-shadow .18s;
-      font-family: inherit;
-      font-size: 14px;
-    }
-
-    input:focus,
-    select:focus,
-    textarea:focus {
-      border-color: var(--brand);
-      box-shadow: 0 0 0 3px rgba(30, 122, 58, .12);
-    }
-
-    textarea {
-      min-height: 92px;
-      resize: vertical
-    }
-
-    .row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px
-    }
-
-    .fine {
-      margin-top: 10px;
-      color: rgba(0, 0, 0, .40);
-      font-size: 12px;
-    }
-
-    section {
-      padding: 56px 0;
-      border-top: 1px solid rgba(0, 0, 0, .06);
-    }
-
-    section.hero {
-      border-top: none;
-    }
-
-    .overline {
-      display: block;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--brand);
-      margin-bottom: 10px;
-    }
-
-    /* ─── Dark sections ─── */
-    .dark-section {
-      background: var(--dark-bg);
-      color: var(--dark-text);
-      border-top-color: rgba(255, 255, 255, .06);
-    }
-
-    .dark-section .overline { color: var(--brand2); }
-
-    .dark-section .section-title h2,
-    .dark-section h3 { color: var(--dark-text); }
-
-    .dark-section .section-title p,
-    .dark-section .mini p,
-    .dark-section p,
-    .dark-section ul li,
-    .dark-section .sub { color: var(--dark-muted); }
-
-    .dark-section strong { color: var(--dark-text); }
-
-    .dark-section .card {
-      background: var(--dark-card);
-      border-color: rgba(255, 255, 255, .08);
-      box-shadow: none;
-    }
-
-    .dark-section .stat {
-      background: rgba(255, 255, 255, .03);
-      border-color: rgba(255, 255, 255, .07);
-    }
-
-    .dark-section .stat:hover {
-      border-color: rgba(47, 160, 80, .30);
-      background: rgba(47, 160, 80, .05);
-    }
-
-    .dark-section .stat.highlight {
-      border-color: rgba(47, 160, 80, .30);
-      background: rgba(47, 160, 80, .08);
-    }
-
-    .dark-section .stat.highlight b { color: var(--brand2); }
-
-    .dark-section .btn {
-      background: rgba(255, 255, 255, .07);
-      border-color: rgba(255, 255, 255, .14);
-      color: var(--dark-text);
-    }
-
-    .dark-section .btn:hover {
-      background: rgba(255, 255, 255, .12);
-    }
-
-    .dark-section .btn.primary {
-      background: var(--dark-text);
-      color: var(--dark-bg);
-      border-color: transparent;
-    }
-
-    .dark-section .btn.primary:hover { background: #e0ddd8; }
-
-    .dark-section .tag {
-      background: rgba(255, 255, 255, .05);
-      border-color: rgba(255, 255, 255, .12);
-      color: rgba(240, 237, 232, .70);
-    }
-
-    .dark-section .tag.ok {
-      border-color: rgba(47, 160, 80, .35);
-      background: rgba(47, 160, 80, .10);
-      color: #5dd87a;
-    }
-
-    .dark-section .tag.warn {
-      border-color: rgba(184, 92, 0, .35);
-      background: rgba(184, 92, 0, .10);
-      color: #e0963a;
-    }
-
-    .dark-section .tag.sold {
-      border-color: rgba(220, 80, 60, .35);
-      background: rgba(220, 80, 60, .10);
-      color: #e87060;
-    }
-
-    .dark-section table {
-      background: transparent;
-      border-color: rgba(255, 255, 255, .10);
-    }
-
-    .dark-section th {
-      background: rgba(255, 255, 255, .04);
-      color: var(--dark-muted);
-    }
-
-    .dark-section tr+tr td { border-top-color: rgba(255, 255, 255, .07); }
-    .dark-section td { color: var(--dark-text); }
-
-    .dark-section .img { border-color: rgba(255, 255, 255, .08); }
-
-    .dark-section .gallery .img { border-color: rgba(255, 255, 255, .05); }
-
-    .dark-section .map-embed { border-color: rgba(255, 255, 255, .10); }
-
-    .dark-section .map-link { color: var(--dark-text); }
-
-    .dark-section details {
-      background: rgba(255, 255, 255, .03);
-      border-color: rgba(255, 255, 255, .08);
-    }
-
-    .dark-section details[open] {
-      border-color: rgba(47, 160, 80, .28);
-      background: rgba(47, 160, 80, .04);
-    }
-
-    .dark-section summary { color: var(--dark-text); }
-    .dark-section summary::marker { color: var(--brand2); }
-
-    .section-title {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-
-    .section-title h2 {
-      margin: 0;
-      font-size: clamp(22px, 2.4vw, 30px);
-      letter-spacing: -.3px;
-      font-weight: 800;
-    }
-
-    .section-title p {
-      margin: 8px 0 0;
-      color: var(--muted);
-      max-width: 66ch;
-      font-size: 15px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    @media (max-width: 980px) {
-      .cards .card .img {
-        height: 160px
-      }
-    }
-
-    .mini {
-      padding: 20px;
-    }
-
-    .mini h3 {
-      margin: 0 0 10px;
-      font-size: 15.5px;
-      font-weight: 700;
-      letter-spacing: -.1px;
-    }
-
-    .mini p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      min-height: 44px;
-      line-height: 1.6;
-    }
-
-    .availability {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 14px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: separate;
-      border-spacing: 0;
-      overflow: hidden;
-      border-radius: var(--radius);
-      border: 1px solid rgba(0, 0, 0, .08);
-      background: var(--card);
-    }
-
-    th,
-    td {
-      padding: 13px 16px;
-      text-align: left;
-      font-size: 14px;
-    }
-
-    th {
-      color: var(--muted);
-      background: rgba(0, 0, 0, .03);
-      font-weight: 600;
-      font-size: 12px;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-    }
-
-    tr+tr td {
-      border-top: 1px solid rgba(0, 0, 0, .06);
-    }
-
-    .tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(0, 0, 0, .10);
-      background: rgba(0, 0, 0, .04);
-      color: var(--muted);
-      font-weight: 500;
-      font-size: 12px;
-    }
-
-    .tag.ok {
-      border-color: rgba(30, 122, 58, .22);
-      background: rgba(30, 122, 58, .07);
-      color: var(--brand);
-    }
-
-    .tag.warn {
-      border-color: rgba(184, 92, 0, .22);
-      background: rgba(184, 92, 0, .07);
-      color: var(--warn);
-    }
-
-    .tag.sold {
-      border-color: rgba(192, 57, 43, .22);
-      background: rgba(192, 57, 43, .06);
-      color: var(--sold);
-    }
-
-    .media {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 14px;
-      align-items: stretch;
-    }
-
-    /* Make children of .media match height */
-    .media > .card,
-    .media > figure {
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-    }
-
-    /* Ensure images inside .media fill their container */
-    .media .img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    figure {
-      margin: 0
-    }
-
-    .img {
-      width: 100%;
-      height: auto;
-      border-radius: var(--radius);
-      border: 1px solid rgba(0, 0, 0, .08);
-      background: rgba(0, 0, 0, .03);
-      display: block;
-    }
-
-    .ph {
-      aspect-ratio: 16/10;
-      border-radius: var(--radius);
-      border: 1px dashed rgba(0, 0, 0, .18);
-      background: rgba(0, 0, 0, .03);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    /* Responsive Google Maps embed */
-    /* Responsive Google Maps embed - allow parent-controlled height */
-    .map-embed {
-      /* Keep a default aspect but allow the container to control height */
-      aspect-ratio: 16/12;
-      height: 100%;
-      min-height: 450px;
-      border-radius: var(--radius);
-      overflow: hidden;
-      border: 1px solid rgba(0,0,0,.08);
-      background: none;
-      display:block;
-      position:relative;
-    }
-
-    /* Ensure the map div fills the embed container */
-    .map-embed #map {
-      width:100%;
-      height:100%;
-      min-height:450px; /* guarantees visible area on small screens */
-      /* guarantees visible area on small screens */
-    }
-
-    .map-embed iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      display: block;
-    }
-
-    /* Small tweak for the external link */
-    .map-link {
-      display: inline-block;
-      margin-top: 8px;
-      color: var(--text);
-      font-weight: 800;
-      text-decoration: none;
-    }
-
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 12px;
-      align-items: stretch;
-    }
-
-    /* Ensure gallery images fully cover their grid cells */
-    .gallery .img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      border-radius: calc(var(--radius) - 4px);
-      border: 1px solid rgba(0, 0, 0, .06);
-    }
-
-    /* Make the main item taller to match the design */
-    .g1 {
-      grid-column: span 6;
-      grid-row: span 2;
-    }
-
-    .g2 {
-      grid-column: span 6;
-      grid-row: span 1;
-    }
-
-    .g3 {
-      grid-column: span 6;
-      grid-row: span 1;
-    }
-
-    .g4 {
-      grid-column: span 6;
-      grid-row: span 1;
-    }
-
-    .g5 {
-      grid-column: span 6;
-      grid-row: span 2;
-    }
-
-    .g6 {
-      grid-column: span 6;
-      grid-row: span 1;
-    }
-
-    @media (max-width: 980px) {
-      .gallery {
-        grid-template-columns: repeat(6, minmax(0, 1fr));
-        grid-auto-rows: 150px
-      }
-
-      .g1 {
-        grid-column: span 6;
-        grid-row: span 1
-      }
-
-      .g2,
-      .g3,
-      .g4,
-      .g5 {
-        grid-column: span 3
-      }
-
-      .g6 {
-        grid-column: span 6
-      }
-    }
-
-    details {
-      border-radius: var(--radius);
-      border: 1px solid rgba(0, 0, 0, .08);
-      background: var(--card);
-      padding: 16px 20px;
-      transition: border-color .2s, background .2s;
-    }
-
-    details[open] {
-      border-color: rgba(30, 122, 58, .28);
-      background: rgba(30, 122, 58, .03);
-    }
-
-    details+details {
-      margin-top: 8px
-    }
-
-    summary {
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 15px;
-      letter-spacing: -.1px;
-      list-style-position: outside;
-    }
-
-    summary::marker {
-      color: var(--brand);
-    }
-
-    .cta-band {
-      padding: 40px 36px;
-      background: var(--text);
-      border: none;
-      border-radius: var(--radius);
-      color: var(--bg);
-    }
-
-    .cta-band h2,
-    .cta-band p {
-      color: var(--bg) !important;
-    }
-
-    footer {
-      padding: 28px 0 48px;
-      color: var(--muted);
-      border-top: 1px solid rgba(0, 0, 0, .08);
-      margin-top: 24px;
-    }
-
-    .footer-grid {
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 18px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: #1c1814;
-      border: none;
-      color: #f7f4ef;
-      padding: 12px 20px;
-      border-radius: 999px;
-      box-shadow: 0 4px 20px rgba(0,0,0,.20);
-      display: none;
-      z-index: 100;
-      font-weight: 600;
-      font-size: 14px;
-    }
-
-    /* Accessibility helpers */
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
-    @media (max-width: 980px) {
-      .grid {
-        grid-template-columns: 1fr
-      }
-
-      .availability {
-        grid-template-columns: 1fr
-      }
-
-      .media {
-        grid-template-columns: 1fr
-      }
-
-      .cards {
-        grid-template-columns: 1fr
-      }
-
-      .row {
-        grid-template-columns: 1fr
-      }
-
-      .nav-links {
-        display: none
-      }
-
-      .gallery {
-        grid-template-columns: repeat(6, minmax(0, 1fr))
-      }
-
-      .g1 {
-        grid-column: span 6;
-      }
-
-      .g2 {
-        grid-column: span 3;
-      }
-
-      .g3 {
-        grid-column: span 3;
-      }
-
-      .g4,
-      .g5,
-      .g6 {
-        grid-column: span 6;
-      }
-    }
-
-    /* Image lightbox styles */
-    .lightbox-overlay {
-      position: fixed;
-      inset: 0;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      background: rgba(0,0,0,0.75);
-      z-index: 200;
-      padding: 20px;
-    }
-
-    .lightbox-overlay.active {
-      display: flex;
-    }
-
-    .lightbox {
-      position: relative;
-      max-width: calc(100% - 40px);
-      max-height: calc(100% - 40px);
-      border-radius: 12px;
-      overflow: hidden;
-      background: #000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .lightbox img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      display: block;
-      background: black;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: rgba(255,255,255,0.10);
-      border: none;
-      color: #fff;
-      font-weight: 600;
-      padding: 8px 10px;
-      border-radius: 10px;
-      cursor: pointer;
-      z-index: 210;
-    }
-
-    .lightbox-close:hover { background: rgba(255,255,255,0.18); }
-
-    /* ─── Mobile nav dropdown ─── */
-    @media (max-width: 980px) {
-      .menu-toggle { display: flex; }
-
-      .nav-links {
-        display: none;
-        flex-direction: column;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: rgba(255, 255, 255, .97);
-        backdrop-filter: blur(16px);
-        border-bottom: 1px solid var(--line);
-        padding: 8px 16px 16px;
-        gap: 2px;
-        z-index: 49;
-      }
-
-      .nav-links.open { display: flex; }
-
-      .nav-links a {
-        padding: 11px 12px;
-        border-radius: 8px;
-        font-size: 15px;
-      }
-    }
-
-    /* ─── Buying steps ─── */
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    @media (max-width: 980px) {
-      .steps { grid-template-columns: 1fr 1fr; }
-    }
-
-    .step {
-      padding: 24px 20px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .step-num {
-      font-size: 40px;
-      font-weight: 800;
-      color: var(--brand);
-      letter-spacing: -2px;
-      line-height: 1;
-      margin-bottom: 16px;
-      opacity: .25;
-    }
-
-    .step h3 {
-      margin: 0 0 8px;
-      font-size: 15.5px;
-      font-weight: 700;
-    }
-
-    .step p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.6;
-    }
-  </style>
 </head>
 
-<body>
-  <a class="sr-only" href="#main">Skip to content</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Sticky Header -->
-  <header class="nav" role="banner">
-    <div class="container nav-inner">
-      <a class="logo" href="#top" aria-label="Ostional.life Home">
-        <img style="width: 36px; height: 36px;" src="/assets/icons/logo.png" alt="logo" loading="lazy"
-          decoding="async" />
-        <span>Ostional<span style="color:var(--muted)">.life</span></span>
-      </a>
-
-      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="/assets/img/logo-240.webp" width="240" height="95" alt="">Ostional.life</a>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="#lots">Lots</a>
         <a href="#location">Location</a>
-        <a href="#los-llanos">Los Llanos</a>
-        <a href="#availability">Availability</a>
-        <a href="#sold-projects">Track Record</a>
-        <a href="#faq">FAQ</a>
+        <a href="#included">What’s included</a>
+        <a href="#buying">How to buy</a>
+        <a href="#faq">Questions</a>
       </nav>
-
-      <div class="nav-ctas" aria-label="Contact actions">
-        <a class="btn small" id="callTop" href="tel:+50683189195" aria-label="Call +506 8318-9195">Call</a>
-        <a class="btn whatsapp small" id="waTop" href="#" aria-label="Schedule a visit on WhatsApp">WhatsApp</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-      </div>
+      <a class="btn btn-main" href="https://wa.me/50683189195?text=Hi%21%20I%27m%20interested%20in%20Los%20Llanos%20in%20R%C3%ADo%20Monta%C3%B1a.%20Can%20you%20share%20details%20and%20help%20me%20schedule%20a%20guided%20visit%3F">WhatsApp</a>
+      <button class="btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="container grid">
+    <section class="hero">
+      <img src="/assets/img/land-palm-1600.webp" srcset="/assets/img/land-palm-900.webp 900w, /assets/img/land-palm-1600.webp 1600w" sizes="(max-width:700px) 260vw, 100vw" width="1600" height="1200" fetchpriority="high" alt="The land at Los Llanos today: flat, cleared ground with a tall palm and a line of green trees.">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Wide, flat land ten minutes from Playa Ostional</h1>
+          <p>Los Llanos is a low-density community of eight lots in Río Montaña, Guanacaste, with Nosara 15 minutes away.</p>
+        </div>
+      </div>
+      <div class="wrap hero-foot">
+        <dl class="facts">
+          <div><dt>water and electricity included</dt><dd>From $150,000</dd></div>
+          <div><dt>every lot</dt><dd>5,000 m²+</dd></div>
+          <div><dt>lots available</dt><dd>4 of 8</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="btn btn-main" href="#lots">See the available lots</a>
+          <a class="btn btn-line on-photo" href="#visit">Schedule a visit</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark" id="lots">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Choose your lot</h2>
+          <p>Select a yellow lot on the plan or in the list. Four are available and four are sold.</p>
+        </div>
+        <div class="lots">
+          <figure>
+            <div class="plan">
+              <img src="/assets/img/site-plan-1300.webp" srcset="/assets/img/site-plan-800.webp 800w, /assets/img/site-plan-1300.webp 1300w" sizes="(max-width:960px) 90vw, 720px" width="1300" height="960" loading="lazy" alt="Aerial site plan. Lots 2 to 8 sit together along an internal road, beside the village and west of the river. Lot 1 is separate, to the south, on the same access road.">
+              <svg viewBox="200 240 1300 960" aria-hidden="true">
+              <polygon class="lot open" data-lot="1" points="411,760 549,790 549,948 504,884 396,858"/><text class="ink" x="470" y="825">1</text>
+              <polygon class="lot open" data-lot="2" points="470,421 619,458 603,563 456,517"/><text class="ink" x="537" y="489">2</text>
+              <polygon class="lot open on" data-lot="3" points="485,316 635,336 620,445 472,408"/><text class="ink" x="553" y="377">3</text>
+              <polygon class="lot" data-lot="4" points="619,458 712,514 780,580 714,650 692,592 603,563"/><text x="690" y="550">4</text>
+              <polygon class="lot open" data-lot="5" points="635,336 764,353 717,502 627,446"/><text class="ink" x="688" y="407">5</text>
+              <polygon class="lot" data-lot="6" points="764,353 805,415 866,490 792,567 717,502"/><text x="786" y="470">6</text>
+              <polygon class="lot" data-lot="7" points="866,490 1016,636 968,712 792,567"/><text x="908" y="602">7</text>
+              <polygon class="lot" data-lot="8" points="780,580 965,722 934,787 714,650"/><text x="846" y="682">8</text>
+              <text class="place" x="1290" y="690">River</text>
+              <text class="place" x="1160" y="470">Village</text>
+              </svg>
+            </div>
+            <figcaption class="note">Los Llanos from above. <a href="/assets/images/croquis.png">Open the full site plan</a></figcaption>
+          </figure>
+          <div>
+            <ul class="lot-list">
+            <li><button type="button" data-lot="1" aria-pressed="false"><span><span class="vh">Lot </span>1</span><small>Available</small></button></li>
+            <li><button type="button" data-lot="2" aria-pressed="false"><span><span class="vh">Lot </span>2</span><small>Available</small></button></li>
+            <li><button type="button" data-lot="3" aria-pressed="true"><span><span class="vh">Lot </span>3</span><small>Available</small></button></li>
+            <li><span class="sold"><span><span class="vh">Lot </span>4</span><small>Sold</small></span></li>
+            <li><button type="button" data-lot="5" aria-pressed="false"><span><span class="vh">Lot </span>5</span><small>Available</small></button></li>
+            <li><span class="sold"><span><span class="vh">Lot </span>6</span><small>Sold</small></span></li>
+            <li><span class="sold"><span><span class="vh">Lot </span>7</span><small>Sold</small></span></li>
+            <li><span class="sold"><span><span class="vh">Lot </span>8</span><small>Sold</small></span></li>
+            </ul>
+            <div class="lot-card" aria-live="polite">
+              <h3 id="lot-name">Lot 3</h3>
+              <p>5,000 m² of flat land, available. Lots start from $150,000, with water and electricity connections included.</p>
+              <a class="btn btn-main" id="lot-link" href="https://wa.me/50683189195?text=Hi%21%20I%27m%20interested%20in%20lot%203%20at%20Los%20Llanos%20in%20R%C3%ADo%20Monta%C3%B1a.%20Can%20you%20send%20me%20the%20price%20and%20details%3F">Ask for the price of lot 3</a>
+              <p class="note">Last updated April 2026. Availability can change, so please confirm with us.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="land">
+      <div class="wrap">
+        <div class="intro">
+          <h2>The land today, and what it could hold</h2>
+          <p>Drag the handle to compare a real photo of the land with one idea for a home on it.</p>
+        </div>
+        <div class="compare">
+          <img src="/assets/img/today-1600.webp" srcset="/assets/img/today-800.webp 800w, /assets/img/today-1600.webp 1600w" sizes="(max-width:1200px) 100vw, 1200px" width="1600" height="1200" loading="lazy" alt="The land today: level, cleared ground with a large green tree and a fence line.">
+          <img src="/assets/img/concept-modern-1184.webp" srcset="/assets/img/concept-modern-800.webp 800w, /assets/img/concept-modern-1184.webp 1184w" sizes="(max-width:1200px) 100vw, 1200px" width="1184" height="864" loading="lazy" alt="Concept image of the same view with a two-storey modern house, a lawn and a pool.">
+          <input type="range" min="0" max="100" value="50" aria-label="Compare the land today with a concept image">
+          <span class="bar"></span><span class="tag l">Today</span><span class="tag r">Concept image</span>
+        </div>
+        <div class="stills">
+          <figure><img src="/assets/img/concept-farmhouse-800.webp" width="800" height="584" loading="lazy" alt="Concept image of a white farmhouse with a porch and raised vegetable beds."><figcaption>Concept image: a farmhouse and kitchen garden, in the view at the top of this page.</figcaption></figure>
+          <figure><img src="/assets/img/concept-ranch-800.webp" width="800" height="584" loading="lazy" alt="Concept image of a single-storey ranch house with a wide lawn and a pool."><figcaption>Concept image: a single-storey home for easy living. Houses are not part of the sale.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sky" id="location">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Four beaches within 20 minutes</h2>
+          <p>Río Montaña is quiet and green, and still close to the surf, markets and international community around Nosara.</p>
+        </div>
+        <div class="beaches">
+          <figure><img src="/assets/img/ostional-turtles-1080.webp" width="1080" height="566" loading="lazy" alt="Sea turtles on the dark sand of Playa Ostional at dusk."><figcaption><b>10 minutes</b><strong>Playa Ostional</strong>Famous for the olive ridley turtles that come ashore to nest.</figcaption></figure>
+          <figure><img src="/assets/img/pelada-640.webp" width="640" height="335" loading="lazy" alt="Pale sand and dark rocks at Playa Pelada."><figcaption><b>15 minutes</b><strong>Playa Pelada and Nosara</strong></figcaption></figure>
+          <figure><img src="/assets/img/guiones-640.webp" width="640" height="335" loading="lazy" alt="Waves along the bay at Playa Guiones."><figcaption><b>20 minutes</b><strong>Playa Guiones</strong></figcaption></figure>
+          <figure><img src="/assets/img/san-juanillo-640.webp" width="640" height="335" loading="lazy" alt="Sunset over the sand at Playa San Juanillo."><figcaption><b>20 minutes</b><strong>Playa San Juanillo</strong></figcaption></figure>
+        </div>
+        <details class="map">
+          <summary>Show the Ostional area on a map</summary>
+          <iframe src="https://www.google.com/maps?q=9.996383,-85.676889&amp;z=13&amp;output=embed" loading="lazy" title="Map of Ostional, Costa Rica"></iframe>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=9.996383,-85.676889">Open in Google Maps</a>, or <a href="https://wa.me/50683189195?text=Hi%21%20Can%20you%20send%20me%20the%20exact%20location%20of%20Los%20Llanos%20in%20R%C3%ADo%20Monta%C3%B1a%3F">ask us for the exact pin of the lots</a>.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="band" id="included">
+      <div class="wrap">
+        <div class="intro">
+          <h2>What you get with each lot</h2>
+          <p>Services, access and legal status, stated plainly.</p>
+        </div>
+        <div class="split">
+          <dl class="spec">
+            <div><dt>Water</dt><dd><strong>Connection included.</strong> Supplied by ASADA Ostional.</dd></div>
+            <div><dt>Electricity</dt><dd><strong>Connection included.</strong> Supplied by Coopeguanacaste.</dd></div>
+            <div><dt>Title</dt><dd><strong>Its own registered property number (<i lang="es">finca</i>)</strong> and cadastral plan, compliant with Costa Rican regulations.</dd></div>
+            <div><dt>Zoning</dt><dd>Mixed use.</dd></div>
+            <div><dt>Access</dt><dd>By agricultural easement (<i lang="es">servidumbre</i>).</dd></div>
+            <div><dt>Terrain</dt><dd>Flat, with space for a house plus a garden or orchard.</dd></div>
+            <div><dt>Mobile</dt><dd>Coverage from Kölbi and Claro.</dd></div>
+            <div><dt>Internet</dt><dd>High speed through Starlink.</dd></div>
+          </dl>
+          <figure><img src="/assets/img/land-trees-800.webp" width="800" height="600" loading="lazy" alt="Mature trees at the edge of the cleared land in morning light."><figcaption>Mature trees at the edge of the land.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark" id="buying">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Buy from anywhere in four steps</h2>
+          <p>You deal directly with the landowner. There are no agents and no commissions.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>Visit the land</h3><p>Message or call us to arrange a private tour, in person or by video call. Visits are by appointment.</p></li>
+          <li><h3>Choose your lot</h3><p>Walk the terrain and pick the lot that fits your plans and budget.</p></li>
+          <li><h3>Reserve with 20%</h3><p>A 20% deposit secures your lot.</p></li>
+          <li><h3>Complete the transfer</h3><p>A registered notary handles a standard Costa Rican transfer. Foreign buyers have the same ownership rights as locals.</p></li>
+        </ol>
+        <div class="terms">
+          <h3>Owner financing is available</h3>
+          <div>
+            <p>There is no fixed rate or rigid schedule. Tell us your down payment and what you can pay each month or year, and we’ll see if we can make it work. We also accept purchase offers.</p>
+            <div class="actions"><a class="btn btn-main" href="https://wa.me/50683189195?text=Hi%21%20I%27m%20interested%20in%20Los%20Llanos%20in%20R%C3%ADo%20Monta%C3%B1a.%20I%27d%20like%20to%20talk%20about%20owner%20financing.">Discuss financing on WhatsApp</a><a class="btn btn-line" href="tel:+50683189195">Call +506 8318-9195</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="fit">
+      <div class="wrap">
+        <div class="intro">
+          <h2>Is this the right place for you?</h2>
+          <p>Life here is outdoors and unhurried, in the region known as Costa Rica’s Blue Zone, with organic markets and a multicultural community nearby.</p>
+        </div>
+        <div class="fit">
+          <div><h3>A good fit for</h3><ul><li>Retirees who want peace and space</li><li>Young families who need room to grow</li><li>Digital nomads and international buyers</li><li>Anyone planning a home with a garden, orchard or wellness space</li></ul></div>
+          <div><h3>Not a good fit for</h3><ul><li>People who want city life</li><li>People who want a condo or high-density living</li></ul></div>
+        </div>
+        <h2 class="projects-title">Two earlier projects, both sold out</h2>
+        <div class="projects">
+          <div><img src="/assets/img/la-ribera-480.webp" width="480" height="480" loading="lazy" alt=""><div><h3>La Ribera</h3><p>Sold out. Residential project in Río Montaña.</p></div></div>
+          <div><img src="/assets/img/las-brisas-480.webp" width="480" height="480" loading="lazy" alt=""><div><h3>Las Brisas</h3><p>Sold out. Community near Ostional.</p></div></div>
+          <div><img src="/assets/img/los-llanos-480.webp" width="480" height="480" loading="lazy" alt=""><div><h3>Los Llanos</h3><p>Our third project. <a href="#lots">See the four available lots</a></p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sky" id="faq">
+      <div class="wrap faq">
+        <h2>Questions buyers ask</h2>
         <div>
-          <div class="badge">Blue Zone · Beaches nearby · Wellness &amp; Retirement</div>
-          
-          <h1>Live the <span class="gradient-text">Ostional Life</span> — spacious land, nature, and beaches nearby.</h1>
-
-          <p class="sub">
-            A low-density community in <strong>Río Montaña, Guanacaste</strong>, featuring large <strong>flat lots
-              starting at 5,000 m²</strong>.
-            Designed for <strong>retirement</strong>, <strong>wellness</strong>, and <strong>families</strong> seeking
-            peace—minutes from Nosara and iconic beaches.
-          </p>
-
-          <div class="hero-cta">
-            <a class="btn primary" href="#contact" aria-label="Schedule a guided visit via WhatsApp">Schedule a guided
-              visit</a>
-            <a class="btn" href="#availability" aria-label="See current availability">See availability</a>
-          </div>
-
-          <div class="stats" aria-label="Quick highlights">
-            <div class="stat highlight">
-              <b>From $150K</b>
-              <span>Starting price</span>
-            </div>
-            <div class="stat">
-              <b>5,000 m²+</b>
-              <span>Spacious flat lots</span>
-            </div>
-            <div class="stat">
-              <b>4 remaining</b>
-              <span>Out of 8 lots total</span>
-            </div>
-            <div class="stat">
-              <b>Proven track</b>
-              <span>2 sold-out projects</span>
-            </div>
-          </div>
-
-          <div style="margin-top:16px; display:flex; gap:8px; flex-wrap:wrap">
-            <span class="tag">Río Montaña, Guanacaste</span>
-            <span class="tag">Retirement · Family · Digital nomads</span>
-            <span class="tag">Near Nosara &amp; beaches</span>
-          </div>
-        </div>
-
-        <!-- Hero Media / Lead Card -->
-        <aside class="card leadform" id="contact" aria-label="Contact form">
-          <h2>Get full details &amp; schedule a visit</h2>
-          <p>Send us a message and we’ll reach out within a few hours.</p>
-
-          <form id="leadForm">
-            <div class="field">
-              <label for="name">Name</label>
-              <input id="name" name="name" autocomplete="name" placeholder="Your name" required />
-            </div>
-            <div class="field">
-              <label for="phone">WhatsApp / Phone</label>
-              <input id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+1 / +506 ..." required />
-            </div>
-            <div class="field">
-              <label for="message">What are you looking for? <span style="font-weight:400;text-transform:none;letter-spacing:0">(optional)</span></label>
-              <textarea id="message" name="message" style="min-height:72px"
-                placeholder="e.g. retirement home, vacation property, investment..."></textarea>
-            </div>
-
-            <button class="btn primary" type="submit" style="width:100%;margin-top:4px">Send via WhatsApp</button>
-
-            <div class="fine">By submitting you agree to be contacted about this project. Availability subject to change.</div>
-
-            <a class="btn whatsapp" id="waCard" href="#" style="width:100%;margin-top:10px;justify-content:center">Message directly on WhatsApp</a>
-          </form>
-        </aside>
-      </div>
-
-      <!-- Hero image -->
-      <div class="container" style="margin-top:24px">
-        <figure aria-label="Hero lifestyle image" style="margin:0">
-          <img class="img" src="/assets/images/hero.png"
-            style="width:100%;aspect-ratio:21/8;object-fit:cover;border-radius:var(--radius)"
-            alt="Flat land surrounded by tropical nature in Río Montaña, Guanacaste, Costa Rica."
-            loading="eager" decoding="async" />
-        </figure>
-      </div>
-    </section>
-
-    <!-- LOCATION -->
-    <section id="location" class="dark-section" aria-label="Location section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Location</span>
-            <h2>Perfectly located near Costa Rica’s most iconic beaches</h2>
-            <p>
-              Los Llanos is located in Río Montaña, Guanacaste—offering privacy and nature while staying close to
-              vibrant beach towns and international communities.
-            </p>
-          </div>
-        </div>
-
-        <div class="media">
-          <div class="card mini">
-            <h3>Minutes to key destinations</h3>
-            <p style="margin-bottom:12px">
-              Easy access to Nosara, surf beaches, and nature experiences—ideal for a calm lifestyle without feeling
-              isolated.
-            </p>
-
-            <div class="cards" style="grid-template-columns: 1fr; gap:10px">
-              <div class="card mini" style="background:rgba(0,0,0,.025)">
-                <h3 style="margin:0 0 4px">15 minutes</h3>
-                <p>Nosara & Playa Pelada</p>
-              </div>
-              <div class="card mini" style="background:rgba(0,0,0,.025)">
-                <h3 style="margin:0 0 4px">10 minutes</h3>
-                <p>Playa Ostional (famous for olive ridley turtle nesting)</p>
-              </div>
-              <div class="card mini" style="background:rgba(0,0,0,.025)">
-                <h3 style="margin:0 0 4px">20 minutes</h3>
-                <p>Playa Guiones & San Juanillo</p>
-              </div>
-            </div>
-
-            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
-              <a class="btn whatsapp" id="waLocation" href="#">Ask for the exact pin</a>
-              <a class="btn" href="#gallery">See photos</a>
-            </div>
-          </div>
-
-          <figure class="card mini" aria-label="Map preview" style="min-height: 538px;">
-            <div class="map-embed" role="region" aria-label="Map — Ostional, Costa Rica">
-              <div id="map" aria-hidden="false"></div>
-            </div>
-            <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=9.996383,-85.676889"
-              target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
-          </figure>
-
-          <script>
-            /* Map initialization: center on Ostional, Costa Rica */
-            function initMap() {
-              const center = { lat: 9.996383, lng: -85.676889 };
-              const mapEl = document.getElementById('map');
-              // Create a map and place a marker
-              const map = new google.maps.Map(mapEl, {
-                center,
-                zoom: 13,
-                mapTypeControl: false,
-                streetViewControl: false
-              });
-              new google.maps.Marker({ position: center, map, title: 'Ostional, Costa Rica' });
-            }
-
-            (function loadGoogleMaps() {
-              var API_KEY = 'YOUR_API_KEY'; // <-- replace this with your key
-              var mapEl = document.getElementById('map');
-              if (!API_KEY || API_KEY === 'YOUR_API_KEY') {
-                // Fallback to simple iframe (no API key required)
-                mapEl.innerHTML = '<iframe src="https://www.google.com/maps?q=9.996383,-85.676889&z=13&output=embed" loading="lazy" title="Ostional, Costa Rica" style="width:100%;height:100%;border:0"></iframe>';
-                return;
-              }
-
-              // Load Google Maps JS API with callback
-              window.initMap = initMap;
-              var s = document.createElement('script');
-              s.src = 'https://maps.googleapis.com/maps/api/js?key=' + API_KEY + '&callback=initMap';
-              s.defer = true;
-              s.async = true;
-              document.head.appendChild(s);
-            })();
-          </script>
+          <details><summary>What does the price include?</summary><p>Lots start from $150,000. That includes the water connection (ASADA Ostional) and the electricity connection (Coopeguanacaste). Contact us for the exact price of each lot.</p></details>
+          <details><summary>Can foreigners buy property in Costa Rica?</summary><p>Yes. Foreigners can own property with the same ownership rights as locals. We can share the recommended process and contacts.</p></details>
+          <details><summary>What can I build on the lot?</summary><p>The lots have mixed-use zoning and suit a home with a garden or orchard. We’ll share the practical guidelines and local considerations.</p></details>
+          <details><summary>Is owner financing available?</summary><p>Yes. There are no fixed rates or rigid payment schedules. Tell us your down payment and what you can comfortably pay each month or year, and we’ll see if we can make it work.</p></details>
+          <details><summary>How do I schedule a visit?</summary><p>Message us on WhatsApp or call <a href="tel:+50683189195">+506 8318-9195</a>. We’ll confirm a time and meet you there.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- LIFESTYLE -->
-    <section id="lifestyle" aria-label="Lifestyle section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Lifestyle</span>
-            <h2>A lifestyle focused on wellness, nature, and simplicity</h2>
-            <p>
-              Life in Río Montaña is about space, calm, and connection to nature—near a multicultural beach area with
-              organic markets and a healthy pace of life.
-            </p>
-          </div>
-        </div>
-
-        <div class="media">
-          <div class="card mini">
-            <h3>Why people choose this area</h3>
-            <p>
-              This region is part of Costa Rica’s <strong>Blue Zone</strong> context—often associated with healthy
-              living, outdoor routines, and community-centered lifestyles.
-              It’s a great fit for those who want to slow down while staying close to world-class beaches and an
-              international atmosphere.
-            </p>
-            <ul style="margin:12px 0 0; color:var(--muted); font-weight:750">
-              <li>Peaceful, nature-oriented living</li>
-              <li>Close to beaches & surf culture</li>
-              <li>Organic markets & wellness experiences</li>
-              <li>Multicultural community with international residents</li>
-            </ul>
-          </div>
-
-          <figure aria-label="Lifestyle image" class="card mini">
-            <img class="img" src="/assets/images/lifestyle.png"
-              alt="Wellness and lifestyle near Nosara and Ostional, Costa Rica." loading="lazy" decoding="async" />
-          </figure>
-        </div>
+    <section class="contact dark" id="visit">
+      <img src="/assets/img/ostional-sunset-1080.webp" width="1080" height="566" loading="lazy" alt="Orange sunset over the sea at Playa Ostional.">
+      <div>
+        <h2>Come and walk the land</h2>
+        <p>Your answers open in WhatsApp as a message to us. You can check it before you send it.</p>
+        <form id="visit-form" action="https://wa.me/50683189195">
+          <div class="field"><label for="name">Your name</label><input id="name" autocomplete="name" required aria-describedby="name-err"><span class="err" id="name-err" role="alert"></span></div>
+          <div class="field"><label for="lot">Lot</label><select id="lot"><option>Not sure yet</option><option>Lot 1</option><option>Lot 2</option><option>Lot 3</option><option>Lot 5</option></select></div>
+          <div class="field"><label for="message">What are you planning? <span class="optional">(optional)</span></label><textarea id="message" rows="3"></textarea></div>
+          <button class="btn btn-main" type="submit">Continue in WhatsApp</button>
+        </form>
+        <p class="note">We reply within 24 business hours. Prefer to talk? <a href="tel:+50683189195">Call +506 8318-9195</a></p>
       </div>
     </section>
-
-    <!-- LOS LLANOS -->
-    <section id="los-llanos" aria-label="Los Llanos project section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">The Project</span>
-            <h2>Los Llanos — Large flat lots in a low-density community</h2>
-            <p>
-              A boutique development of only 8 spacious lots designed to provide privacy, flexibility, and room to
-              create your ideal home.
-            </p>
-          </div>
-        </div>
-
-        <div class="media">
-          <div class="card mini">
-            <h3>Project highlights</h3>
-            <ul style="margin:12px 0 0; color:var(--muted); font-weight:600; line-height:1.9">
-              <li>Starting from <strong style="color:var(--text)">$150,000</strong> — water &amp; electricity included</li>
-              <li>Lots of <strong style="color:var(--text)">5,000 m²+</strong></li>
-              <li><strong style="color:var(--text)">Flat topography</strong> — great for building &amp; gardens</li>
-              <li><strong style="color:var(--text)">Low-density</strong> — only 8 lots for maximum privacy</li>
-              <li>Ideal for retirement, wellness, or family living</li>
-            </ul>
-
-            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
-              <a class="btn whatsapp" id="waLosLlanos" href="#">Get project details</a>
-              <a class="btn" href="#availability">Check availability</a>
-            </div>
-
-            <p style="margin-top:14px; color:var(--muted); font-size:13px; padding:12px 14px; background:rgba(30,122,58,.05); border:1px solid rgba(30,122,58,.18); border-radius:10px;">
-              Prices start from <strong style="color:var(--brand)">$150,000</strong>. Water &amp; electricity services included in the purchase price.
-            </p>
-          </div>
-
-          <div class="card mini" aria-label="Availability callout">
-            <h3>Want the best fit?</h3>
-            <p>
-              Tell us what you’re building — retirement home, wellness retreat, home + garden — and we’ll suggest the most suitable lots.
-            </p>
-            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
-              <a class="btn primary" href="#contact">Get details &amp; pricing</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- AVAILABILITY -->
-    <section id="availability" aria-label="Availability section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Availability</span>
-            <h2>Current availability</h2>
-            <p>8 lots total — 4 sold, <strong>4 still available</strong>. Act fast.</p>
-          </div>
-        </div>
-
-        <div class="media">
-          <table aria-label="Availability table">
-            <thead>
-              <tr>
-                <th>Lot</th>
-                <th>Size</th>
-                <th>Price</th>
-                <th>Status</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Lot 1</td>
-                <td>5,000 m²</td>
-                <td><a href="#contact" style="color:var(--brand);font-weight:600">Inquire</a></td>
-                <td><span class="tag ok">Available</span></td>
-              </tr>
-              <tr>
-                <td>Lot 2</td>
-                <td>5,000 m²</td>
-                <td><a href="#contact" style="color:var(--brand);font-weight:600">Inquire</a></td>
-                <td><span class="tag ok">Available</span></td>
-              </tr>
-              <tr>
-                <td>Lot 3</td>
-                <td>5,000 m²</td>
-                <td><a href="#contact" style="color:var(--brand);font-weight:600">Inquire</a></td>
-                <td><span class="tag ok">Available</span></td>
-              </tr>
-              <tr style="opacity:.45">
-                <td>Lot 4</td>
-                <td>5,000 m²</td>
-                <td>—</td>
-                <td><span class="tag sold">Sold</span></td>
-              </tr>
-              <tr>
-                <td>Lot 5</td>
-                <td>5,000 m²</td>
-                <td><a href="#contact" style="color:var(--brand);font-weight:600">Inquire</a></td>
-                <td><span class="tag ok">Available</span></td>
-              </tr>
-              <tr style="opacity:.45">
-                <td>Lot 6</td>
-                <td>5,000 m²</td>
-                <td>—</td>
-                <td><span class="tag sold">Sold</span></td>
-              </tr>
-              <tr style="opacity:.45">
-                <td>Lot 7</td>
-                <td>5,000 m²</td>
-                <td>—</td>
-                <td><span class="tag sold">Sold</span></td>
-              </tr>
-              <tr style="opacity:.45">
-                <td>Lot 8</td>
-                <td>5,000 m²</td>
-                <td>—</td>
-                <td><span class="tag sold">Sold</span></td>
-              </tr>
-            </tbody>
-          </table>
-
-          <figure aria-label="Legal documents image" class="card mini">
-            <img class="img zoom" src="/assets/images/croquis.png"
-              alt="Los Llanos site plan showing 8 lots and current availability." loading="lazy" decoding="async" />
-          </figure>
-        </div>
-
-        <p style="margin-top:10px; color:var(--muted); font-size:12px">
-          Last updated: April 2026 · Availability subject to change — contact us to confirm.
-        </p>
-
-      </div>
-    </section>
-
-    <!-- HOW IT LOOKS TODAY -->
-    <section id="looks" aria-label="Gallery section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">The Land</span>
-            <h2>How It Looks Today</h2>
-            <p>A broad, pristine canvas of natural land—ready to be shaped into homes, gardens, and spaces for living
-              well.</p>
-          </div>
-        </div>
-
-        <div class="gallery" role="list">
-          <img class="img g1" role="listitem" src="/assets/gallery/1.jpg" alt="Playa Ostional coastline." loading="lazy"
-            decoding="async" />
-          <img class="img g2" role="listitem" src="/assets/gallery/2.jpg" alt="Playa Ostional coastline." loading="lazy"
-            decoding="async" />
-
-          <img class="img g3" role="listitem" src="/assets/gallery/3.jpg" alt="Playa Guiones / surf lifestyle."
-            loading="lazy" decoding="async" />
-        </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WILL BE -->
-    <section id="future-looks" class="dark-section" aria-label="Future gallery section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Vision</span>
-            <h2>How It Could Be</h2>
-            <p>Make your vacation or permanent home a reality, create private retreats, gardens, and living spaces shaped
-              to your vision.</p>
-          </div>
-        </div>
-
-        <div class="gallery" role="list">
-          <img class="img g1" role="listitem" src="/assets/gallery/1ai.png" alt="Playa Ostional coastline."
-            loading="lazy" decoding="async" />
-          <img class="img g2" role="listitem" src="/assets/gallery/2ai.png" alt="Playa Ostional coastline."
-            loading="lazy" decoding="async" />
-            <img class="img g3" role="listitem" src="/assets/gallery/3ai.png" alt="Playa Ostional coastline."
-            loading="lazy" decoding="async" />
-        </div>
-      </div>
-    </section>
-
-    <!-- UTILITIES -->
-    <section id="utilities" aria-label="Utilities section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Utilities &amp; Services</span>
-            <h2>Essential services & connectivity</h2>
-            <p>Clear utility information—important for international buyers planning a move.</p>
-          </div>
-        </div>
-
-        <div class="cards">
-          <div class="card mini" style="border-color: rgba(30,122,58,.22)">
-            <h3>Water</h3>
-            <p>Supply via <strong>ASADA Ostional</strong>.</p>
-            <span class="tag ok" style="margin-top:10px">Included in price</span>
-          </div>
-          <div class="card mini" style="border-color: rgba(30,122,58,.22)">
-            <h3>Electricity</h3>
-            <p>Service through <strong>Coopeguanacaste</strong>.</p>
-            <span class="tag ok" style="margin-top:10px">Included in price</span>
-          </div>
-          <div class="card mini">
-            <h3>Mobile</h3>
-            <p>Coverage with <strong>Kölbi</strong> and <strong>Claro</strong>.</p>
-          </div>
-          <div class="card mini">
-            <h3>Internet</h3>
-            <p>High-speed via <strong>Starlink</strong>.</p>
-          </div>
-          <div class="card mini">
-            <h3>Access</h3>
-            <p>Via <strong>agricultural easement</strong> (servitude).</p>
-          </div>
-          <div class="card mini">
-            <h3>🌿 Land</h3>
-            <p><strong>Flat lots</strong> with space for home + garden/orchard lifestyle.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- LEGAL -->
-    <section id="legal" aria-label="Legal section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Legal</span>
-            <h2>Clear legal structure and peace of mind</h2>
-            <p>We prioritize transparent documentation and a straightforward buying process.</p>
-          </div>
-        </div>
-
-        <div class="media">
-          <div class="card mini">
-            <h3>Delivered with secure documentation</h3>
-            <p>
-              Each lot is delivered with its own registered property number (<em>finca</em>) and cadastral plan, fully
-              compliant with Costa Rican regulations.
-            </p>
-            <ul style="margin:12px 0 0; color:var(--muted); font-weight:750">
-              <li>Registered finca + cadastral plan</li>
-              <li>Agricultural easement access</li>
-              <li>Mixed-use zoning</li>
-              <li>Clear documentation for transfer</li>
-            </ul>
-          </div>
-
-          <figure aria-label="Legal documents image" class="card mini">
-            <img class="img" src="/assets/images/legal.png"
-              alt="Symbolic image representing clear legal documentation for property ownership." loading="lazy"
-              decoding="async" />
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- QUALIFIER -->
-    <section id="for-you" aria-label="Ideal buyer section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Ideal Buyer</span>
-            <h2>Is this the right place for you?</h2>
-            <p>We want the right fit—this helps you decide quickly.</p>
-          </div>
-        </div>
-
-        <div class="media">
-          <div class="card mini">
-            <h3>Perfect for</h3>
-            <ul style="margin:12px 0 0; color:var(--muted); font-weight:750">
-              <li>Retirees seeking peace and space</li>
-              <li>Young families wanting room to grow</li>
-              <li>Digital nomads and international buyers</li>
-              <li>Home + garden / orchard / wellness living</li>
-            </ul>
-
-            <h3 style="margin-top:16px">Not ideal for</h3>
-            <ul style="margin:12px 0 0; color:var(--muted); font-weight:750">
-              <li>City-life seekers</li>
-              <li>High-density or condo-style living</li>
-            </ul>
-          </div>
-
-          <figure aria-label="Lifestyle people image" class="card mini">
-            <img class="img" src="/assets/images/qualifier.png"
-              alt="People enjoying a calm lifestyle near nature in Guanacaste, Costa Rica." loading="lazy"
-              decoding="async" />
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- PURCHASE OPTIONS -->
-    <section id="purchase" aria-label="Purchase options section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Purchase</span>
-            <h2>Flexible purchase options</h2>
-            <p>Lots starting from <strong>$150,000</strong> — water &amp; electricity included. Simple, conversation-based process with clear next steps.</p>
-          </div>
-        </div>
-
-        <div class="media">
-          <div class="card mini">
-            <h3>How to move forward</h3>
-            <ul style="margin:12px 0 0; color:var(--muted); font-weight:600; line-height:1.8">
-              <li>Lots starting from <strong style="color:var(--text)">$150,000</strong></li>
-              <li>💧⚡ <strong style="color:var(--text)">Water &amp; electricity included</strong> in purchase price</li>
-              <li>🏡 <strong style="color:var(--text)">Direct sale by landowner</strong> — no agents, no commissions</li>
-              <li>We accept purchase offers</li>
-              <li>Owner financing available — tell us your down payment and what you can pay monthly or annually and we'll work something out</li>
-              <li>Reservation with <strong style="color:var(--text)">20% deposit</strong></li>
-              <li>Guided visits by appointment only</li>
-            </ul>
-
-            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
-              <a class="btn whatsapp" id="waPurchase" href="#">Discuss options on WhatsApp</a>
-              <a class="btn" href="tel:+50683189195">Call to schedule</a>
-            </div>
-          </div>
-
-          <figure aria-label="Purchase visit image" class="card mini">
-            <img class="img" src="/assets/images/purchase.png"
-              alt="Guided visit through the property in Río Montaña, Guanacaste." loading="lazy" decoding="async" />
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section id="how-it-works" aria-label="Buying process">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">How It Works</span>
-            <h2>Buy from anywhere in 4 simple steps</h2>
-            <p>Designed for international buyers — straightforward, transparent, no surprises.</p>
-          </div>
-        </div>
-
-        <div class="steps">
-          <div class="step">
-            <div class="step-num">01</div>
-            <h3>Schedule a guided visit</h3>
-            <p>Message us on WhatsApp or call. We'll arrange a private tour of the lots at your convenience — in person or via video call.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">02</div>
-            <h3>Choose your lot</h3>
-            <p>Walk the terrain, understand the surroundings, and choose the lot that best fits your vision and budget.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">03</div>
-            <h3>Reserve with 20% deposit</h3>
-            <p>Secure your lot with a 20% deposit. Owner financing is available — just tell us your down payment and what works for you monthly or annually.</p>
-          </div>
-          <div class="step">
-            <div class="step-num">04</div>
-            <h3>Complete the transfer</h3>
-            <p>Standard Costa Rican property transfer through a registered notary. Full ownership — same rights as local buyers.</p>
-          </div>
-        </div>
-
-        <div style="margin-top:24px; display:flex; gap:10px; flex-wrap:wrap">
-          <a class="btn whatsapp" id="waHowItWorks" href="#">Start the process on WhatsApp</a>
-          <a class="btn" href="#faq">Read FAQ</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- GALLERY -->
-    <section id="gallery" class="dark-section" aria-label="Gallery section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Gallery</span>
-            <h2>Experience the surroundings</h2>
-            <p>A visual glimpse of the land, nearby river, beaches, and the lifestyle that defines life in Río Montaña.
-            </p>
-          </div>
-        </div>
-
-        <div class="gallery" role="list">
-          <!-- Replace with real images (8–12 recommended) -->
-          <img class="img g1" role="listitem" src="/assets/gallery/Ostional1.jpeg" alt="Playa Ostional coastline."
-            loading="lazy" decoding="async" />
-          <img class="img g2" role="listitem" src="/assets/gallery/Ostional2.jpeg" alt="Playa Ostional coastline."
-            loading="lazy" decoding="async" />
-
-          <img class="img g3" role="listitem" src="/assets/gallery/Guiones.jpeg" alt="Playa Guiones / surf lifestyle."
-            loading="lazy" decoding="async" />
-          <img class="img g4" role="listitem" src="/assets/gallery/Peladas.jpeg" alt="Playa Pelada / Nosara area."
-            loading="lazy" decoding="async" />
-
-          <img class="img g5" role="listitem" src="/assets/gallery/SanJuanillo1.jpeg" alt="Playa San Juanillo"
-            loading="lazy" decoding="async" />
-          <img class="img g6" role="listitem" src="/assets/gallery/SanJuanillo2.jpeg" alt="Playa San Juanillo"
-            loading="lazy" decoding="async" />
-        </div>
-      </div>
-    </section>
-
-    <!-- SOLD PROJECTS -->
-    <section id="sold-projects" aria-label="Sold projects section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">Track Record</span>
-            <h2>Proven projects in Río Montaña</h2>
-            <p>Track record matters. Two completed projects in the area are fully sold out.</p>
-          </div>
-        </div>
-
-        <div class="cards">
-          <div class="card mini">
-            <h3>La Rivera — <span class="tag warn">Sold Out</span></h3>
-            <p>Fully sold residential project next to Río Montaña.</p>
-            <!-- <div class="ph" style="margin-top:12px">[La Rivera image]</div> -->
-            <img class="img" src="/assets/images/la-ribera.png" alt="La Rivera" loading="lazy" decoding="async" />
-          </div>
-          <div class="card mini">
-            <h3>Las Brisas — <span class="tag warn">Sold Out</span></h3>
-            <p>Sold-out community near Ostional.</p>
-            <!-- <div class="ph" style="margin-top:12px">[Las Brisas image]</div> -->
-            <img class="img" src="/assets/images/las-brisas.png" alt="Las Brisas" loading="lazy" decoding="async" />
-          </div>
-          <div class="card mini">
-            <h3>Los Llanos — <span class="tag ok">Available</span></h3>
-            <p>Spacious lots (5,000 m²+) in a low-density community.</p>
-            <!-- <div class="ph" style="margin-top:12px">[Los Llanos image]</div> -->
-            <img class="img" src="/assets/images/los-llanos.png" alt="Los LLanos" loading="lazy" decoding="async" />
-          </div>
-        </div>
-
-        <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
-          <a class="btn primary" href="#availability">View current availability</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" aria-label="FAQ section">
-      <div class="container">
-        <div class="section-title">
-          <div>
-            <span class="overline">FAQ</span>
-            <h2>Frequently Asked Questions</h2>
-            <p>Quick answers to the most common questions from international buyers.</p>
-          </div>
-        </div>
-
-        <details>
-          <summary>What is the price? What's included?</summary>
-          <div style="color:var(--muted); margin-top:10px; line-height:1.7">
-            Lots start from <strong style="color:var(--text)">$150,000</strong>. The purchase price includes <strong style="color:var(--text)">water (ASADA Ostional) and electricity (Coopeguanacaste)</strong> service connections — no surprise costs on essential utilities. Contact us for exact pricing per lot.
-          </div>
-        </details>
-
-        <details>
-          <summary>How do I schedule a visit?</summary>
-          <div style="color:var(--muted); margin-top:10px">
-            Message us on WhatsApp or call +506 8318-9195. We’ll confirm a time and meet you for a guided visit.
-          </div>
-        </details>
-
-        <details>
-          <summary>Is owner financing available?</summary>
-          <div style="color:var(--muted); margin-top:10px">
-            Yes — and we keep it simple. There are no fixed rates or rigid payment schedules. Just tell us how much you have for a down payment and what you can comfortably pay monthly or annually, and we'll see if we can make it work. Every situation is different and we're open to a real conversation.
-          </div>
-        </details>
-
-        <details>
-          <summary>What utilities are available — and what's included in the price?</summary>
-          <div style="color:var(--muted); margin-top:10px">
-            <strong style="color:var(--brand)">Water (ASADA Ostional) and electricity (Coopeguanacaste) connections are included in the purchase price.</strong> Mobile coverage via Kölbi and Claro. High-speed internet via Starlink.
-          </div>
-        </details>
-
-        <details>
-          <summary>Can foreigners buy property in Costa Rica?</summary>
-          <div style="color:var(--muted); margin-top:10px">
-            Yes—foreigners can own property in Costa Rica with the same ownership rights as locals. We can share the
-            recommended process and contacts.
-          </div>
-        </details>
-
-        <details>
-          <summary>What can I build on the lot?</summary>
-          <div style="color:var(--muted); margin-top:10px">
-            The lots have mixed-use zoning and are ideal for a home with garden/orchard style living. We’ll share the
-            practical guidelines and local considerations.
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <!-- FINAL CTA -->
-    <section aria-label="Final call to action">
-      <div class="container">
-        <div class="cta-band card">
-          <div class="section-title" style="margin-bottom:10px">
-            <div>
-              <h2 style="margin:0">Schedule your guided visit to Los Llanos</h2>
-              <p style="margin:8px 0 0; color:var(--muted)">
-                Lots from <strong style="color:#5dd87a">$150,000</strong>, water &amp; electricity included. Discover a peaceful lifestyle near Costa Rica’s most iconic beaches — contact us for full details and a private visit.
-              </p>
-            </div>
-            <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center">
-              <a class="btn whatsapp" id="waBottom" href="#">WhatsApp</a>
-              <a class="btn" id="callBottom" href="tel:+50683189195" style="background:rgba(247,244,239,.12);border-color:rgba(247,244,239,.25);color:#f7f4ef">Call +506 8318-9195</a>
-            </div>
-          </div>
-          <p style="margin:0; color:rgba(247,244,239,.55); font-size:12px">
-            Availability subject to change. We reply within 24 business hours.
-          </p>
-        </div>
-      </div>
-    </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer role="contentinfo">
-    <div class="container footer-grid">
-      <div style="display:flex; gap:10px; align-items:center">
-        <!-- <span class="mark" style="width:28px;height:28px;border-radius:10px" aria-hidden="true"></span> -->
-        <img style="width: 42px; height: 42px;" src="/assets/icons/logo.png" alt="logo" loading="lazy"
-          decoding="async" />
-        <div>
-          <div style="font-weight:700; color:var(--text)">Ostional.life</div>
-          <div style="font-size:12px; color:var(--muted)">© <span id="year"></span> • Río Montaña, Guanacaste •
-            All rights reserved</div>
-        </div>
-      </div>
-
-      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap">
-        <a class="btn small" href="#top">Back to top</a>
-        <a class="btn small" href="tel:+50683189195">Call</a>
-      </div>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Ostional.life, Río Montaña, Guanacaste, Costa Rica</p>
+      <p><a href="https://wa.me/50683189195?text=Hi%21%20I%27m%20interested%20in%20Los%20Llanos%20in%20R%C3%ADo%20Monta%C3%B1a.%20Can%20you%20share%20details%20and%20help%20me%20schedule%20a%20guided%20visit%3F">WhatsApp</a><a href="tel:+50683189195">Call</a><a href="#top">Back to top</a></p>
     </div>
   </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <!-- Image lightbox / modal -->
-  <div id="lightboxOverlay" class="lightbox-overlay" aria-hidden="true">
-    <div class="lightbox" role="dialog" aria-modal="true">
-      <button id="lightboxClose" class="lightbox-close" aria-label="Close image">✕</button>
-      <img id="lightboxImage" src="" alt="" />
-    </div>
-  </div>
-
-  <script>
-    // =========================
-    // CONFIG (edit as needed)
-    // =========================
-    const CONFIG = {
-      // WhatsApp number in international format WITHOUT "+" and WITHOUT spaces
-      // Using the same as the phone provided: +506 8318-9195 => 50683189195
-      whatsappNumber: "50683189195",
-      phoneNumber: "50683189195",
-      projectName: "Los Llanos (Ostional.life)",
-      defaultWAmessage: "Hi! I’m interested in Los Llanos in Río Montaña. Can you share details and help me schedule a guided visit?"
-    };
-
-    // Helpers
-    const toast = (msg) => {
-      const el = document.getElementById("toast");
-      el.textContent = msg;
-      el.style.display = "block";
-      clearTimeout(window.__t);
-      window.__t = setTimeout(() => (el.style.display = "none"), 2600);
-    };
-
-    const buildWA = (text) => {
-      const base = "https://wa.me/" + CONFIG.whatsappNumber;
-      return base + "?text=" + encodeURIComponent(text);
-    };
-
-    // Year
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    // Wire call links (redundant but safe if you change phone)
-    ["callTop", "callCard", "callBottom"].forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.href = "tel:+" + CONFIG.phoneNumber;
-    });
-
-    // Wire WhatsApp buttons
-    const waButtons = [
-      "waTop", "waCard", "waLocation", "waLosLlanos",
-      "waPurchase", "waHowItWorks", "waBottom"
-    ];
-    waButtons.forEach(id => {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.href = buildWA(CONFIG.defaultWAmessage);
-      el.addEventListener("click", () => toast("Opening WhatsApp…"));
-    });
-
-    // Form -> WhatsApp
-    const form = document.getElementById("leadForm");
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const data = new FormData(form);
-
-      const name = (data.get("name") || "").toString().trim();
-      const phone = (data.get("phone") || "").toString().trim();
-      const message = (data.get("message") || "").toString().trim();
-
-      const text =
-        `Hi! I’m interested in ${CONFIG.projectName}.
-Name: ${name}
-Phone: ${phone}${message ? "\nNotes: " + message : ""}
-
-Please share full details and help me schedule a guided visit.`;
-
-      window.location.href = buildWA(text);
-      toast("Sent! Opening WhatsApp…");
-      form.reset();
-    });
-
-    // Mobile hamburger menu
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
-    if (menuToggle && navLinks) {
-      menuToggle.addEventListener("click", () => {
-        const isOpen = navLinks.classList.toggle("open");
-        menuToggle.setAttribute("aria-expanded", isOpen);
-        menuToggle.innerHTML = isOpen ? "&#10005;" : "&#9776;";
-      });
-      // Close menu when a nav link is clicked
-      navLinks.querySelectorAll("a").forEach(a => {
-        a.addEventListener("click", () => {
-          navLinks.classList.remove("open");
-          menuToggle.setAttribute("aria-expanded", "false");
-          menuToggle.innerHTML = "&#9776;";
-        });
-      });
-    }
-  </script>
-  <script>
-    // Image lightbox (gallery) — open images in a modal
-    (function(){
-      function initLightbox(){
-        const overlay = document.getElementById('lightboxOverlay');
-        const imgEl = document.getElementById('lightboxImage');
-        const closeBtn = document.getElementById('lightboxClose');
-        if(!overlay || !imgEl || !closeBtn) return;
-
-        const open = (src, alt) => {
-          imgEl.src = src;
-          imgEl.alt = alt || '';
-          overlay.classList.add('active');
-          overlay.removeAttribute('aria-hidden');
-          document.body.style.overflow = 'hidden';
-        };
-
-        const close = () => {
-          overlay.classList.remove('active');
-          overlay.setAttribute('aria-hidden','true');
-          imgEl.src = '';
-          document.body.style.overflow = '';
-        };
-
-        // Click thumbnails (gallery + any image explicitly marked with .zoom)
-        document.querySelectorAll('.gallery .img, .img.zoom').forEach(el => {
-          el.style.cursor = 'zoom-in';
-          el.addEventListener('click', (e) => {
-            const src = el.getAttribute('data-large') || el.src;
-            const alt = el.alt || '';
-            open(src, alt);
-          });
-        });
-
-        // Close handlers
-        closeBtn.addEventListener('click', close);
-        overlay.addEventListener('click', (e) => { if(e.target === overlay) close(); });
-        document.addEventListener('keydown', (e) => { if(e.key === 'Escape' && overlay.classList.contains('active')) close(); });
-      }
-
-      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initLightbox);
-      else initLightbox();
-    })();
-  </script>
+  <script src="/assets/js/site.js" defer></script>
 </body>
-
 </html>
